@@ -9,6 +9,6 @@ public class JenkinsTrialApplication {
     public static void main(String[] args) {
         SpringApplication.run(JenkinsTrialApplication.class, args);
 
-        System.out.println("Hello, World!");
+        System.out.println("Hello, hell!");
     }
 }
